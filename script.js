@@ -23,3 +23,8 @@ const fireBtn =
 
 const resetBtn =
   document.getElementById("resetBtn");
+cyberBtn.addEventListener("click", function() {
+
+  console.log("Cyberpunk button clicked!");
+
+});
