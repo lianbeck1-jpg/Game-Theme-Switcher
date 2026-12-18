@@ -40,7 +40,7 @@ oceanBtn.addEventListener("click", function() {
   document.body.style.backgroundColor =
     "#082f49";
 
-  title.style.color = "#38bdf8";
+  title.style.color = "#1c79d6";
 
   themeName.textContent = "Ocean";
 
