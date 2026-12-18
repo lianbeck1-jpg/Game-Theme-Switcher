@@ -72,3 +72,21 @@ button {
 transition: transform 0.3s,
             box-shadow 0.3s;
 }
+.theme-buttons button {
+  flex: 1 1 180px;
+}
+.cyber {
+  background-color: #00e5ff;
+}
+
+.ocean {
+  background-color: #1c79d6;
+}
+
+.forest {
+  background-color: #166534;
+}
+
+.fire {
+  background-color: #b91c1c;
+}
