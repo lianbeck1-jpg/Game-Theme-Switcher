@@ -72,8 +72,10 @@ button {
 transition: transform 0.3s,
             box-shadow 0.3s;
 }
-.theme-buttons button {
-  flex: 1 1 180px;
+.theme-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
 }
 .cyber {
   background-color: #00e5ff;
@@ -97,9 +99,9 @@ button:hover {
               rgba(255, 255, 255, 0.3);
 }
 .reset {
-  background-color: #818285;
   width: 100%;
   margin-top: 20px;
+  background-color: #475569;
 }
 @media (max-width: 500px) {
 
@@ -111,8 +113,8 @@ button:hover {
     font-size: 28px;
   }
 
-  .theme-buttons button {
-    flex: 1 1 100%; 
-  }
-
+.theme-buttons button {
+  width: 100%;
+  padding: 18px;
+}
 }
