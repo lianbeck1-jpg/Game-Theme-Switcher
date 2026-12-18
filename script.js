@@ -9,3 +9,17 @@ const themeName =
   document.getElementById("themeName");
 const title =
   document.getElementById("title");
+const cyberBtn =
+  document.getElementById("cyberBtn");
+
+const oceanBtn =
+  document.getElementById("oceanBtn");
+
+const forestBtn =
+  document.getElementById("forestBtn");
+
+const fireBtn =
+  document.getElementById("fireBtn");
+
+const resetBtn =
+  document.getElementById("resetBtn");
