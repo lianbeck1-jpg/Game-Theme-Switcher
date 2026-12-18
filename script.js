@@ -26,5 +26,7 @@ const resetBtn =
 cyberBtn.addEventListener("click", function() {
 
   console.log("Cyberpunk button clicked!");
+document.body.style.backgroundColor =
+  "#24113e";
 
 });
