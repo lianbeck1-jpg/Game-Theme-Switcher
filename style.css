@@ -101,3 +101,18 @@ button:hover {
   width: 100%;
   margin-top: 20px;
 }
+@media (max-width: 500px) {
+
+  .container {
+    padding: 25px;
+  }
+
+  #title {
+    font-size: 28px;
+  }
+
+  .theme-buttons button {
+    flex: 1 1 100%; 
+  }
+
+}
